@@ -1,0 +1,6 @@
+LDI R0 250
+STORE R0 R0 0 0
+.data 1 300
+LOAD R2 R0 0 0
+.data 1 300
+HALT

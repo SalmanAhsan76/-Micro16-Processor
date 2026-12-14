@@ -1,0 +1,6 @@
+LDI R0 10
+JMP
+.data 1 4
+LDI R0 99
+LDI R1 50
+HALT
